@@ -56,7 +56,7 @@
     <Hosts>
       <Host xsi:type="MailHost">
         <DesktopFormFactor>
-          <FunctionFile resid="functionFile"/>
+          
 
           <ExtensionPoint xsi:type="MessageReadCommandSurface">
             <OfficeTab id="TabDefault">
@@ -94,7 +94,7 @@
       </bt:Images>
 
       <bt:Urls>
-        <bt:Url id="functionFile" DefaultValue="https://mehditiouti00-a11y.github.io/mamounia-laptop-addin/"/>
+        
         <bt:Url id="taskPaneUrl" DefaultValue="https://mehditiouti00-a11y.github.io/mamounia-laptop-addin/"/>
       </bt:Urls>
 

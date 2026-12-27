@@ -8,10 +8,10 @@
   <Version>1.0.0.0</Version>
   <ProviderName>La Mamounia</ProviderName>
   <DefaultLocale>fr-FR</DefaultLocale>
-  <DisplayName DefaultValue="La Mamounia Reservation"/>
+  <DisplayName DefaultValue="Laptop Reservation"/>
   <Description DefaultValue="Acces rapide a la reservation des ordinateurs portables."/>
-  <IconUrl DefaultValue="https://github.githubassets.com/favicons/favicon.png"/>
-  <HighResolutionIconUrl DefaultValue="https://github.githubassets.com/favicons/favicon.png"/>
+  <IconUrl DefaultValue="https://mehditiouti00-a11y.github.io/mamounia-laptop-addin/laptop-reservation-icon.png"/>
+  <HighResolutionIconUrl DefaultValue="https://mehditiouti00-a11y.github.io/mamounia-laptop-addin/laptop-reservation-icon.png"/>
   <SupportUrl DefaultValue="https://github.com/mehditiouti00-a11y/mamounia-laptop-addin"/>
 
   <AppDomains>
@@ -88,9 +88,9 @@
 
     <Resources>
       <bt:Images>
-        <bt:Image id="icon16" DefaultValue="https://github.githubassets.com/favicons/favicon.png"/>
-        <bt:Image id="icon32" DefaultValue="https://github.githubassets.com/favicons/favicon.png"/>
-        <bt:Image id="icon80" DefaultValue="https://github.githubassets.com/favicons/favicon.png"/>
+       <bt:Image id="icon16" DefaultValue="https://mehditiouti00-a11y.github.io/mamounia-laptop-addin/laptop-reservation-icon.png"/>
+       <bt:Image id="icon32" DefaultValue="https://mehditiouti00-a11y.github.io/mamounia-laptop-addin/laptop-reservation-icon.png"/>
+       <bt:Image id="icon80" DefaultValue="https://mehditiouti00-a11y.github.io/mamounia-laptop-addin/laptop-reservation-icon.png"/>
       </bt:Images>
 
       <bt:Urls>

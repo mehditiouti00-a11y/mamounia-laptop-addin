@@ -5,7 +5,7 @@
  xsi:type="MailApp">
 
   <Id>b6d9a3f1-7c42-4e85-9b16-2f0a6c8d41e7</Id>
-  <Version>1.0.0.0</Version>
+  <Version>1.0.1.0</Version>
   <ProviderName>La Mamounia</ProviderName>
   <DefaultLocale>fr-FR</DefaultLocale>
   <DisplayName DefaultValue="Laptop Reservation"/>
